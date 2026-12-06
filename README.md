@@ -1,6 +1,6 @@
 # Dados e instrumentos do TCC — Luso
 
-Repositório de dados do Trabalho de Conclusão de Curso **“Uma linguagem de programação
+Repositório de dados do Trabalho de Conclusão de Curso **“Luso: Uma linguagem de programação
 educacional em português com níveis gramaticais”**, de **Mikael dos Santos Gois**, apresentado
 ao Bacharelado em Ciência da Computação do Instituto Federal de Sergipe (IFS), Campus Itabaiana,
 em 2026.
@@ -96,11 +96,5 @@ O `contar.py` normaliza CRLF para LF antes de calcular, então o hash confere em
 
 ## Licença
 
-Os dados e o código deste repositório estão sob a licença **MIT** (veja `LICENSE`). O texto da
-monografia está sob **CC BY-SA 4.0**. Os registros bibliográficos dos `.bib` mantêm os direitos
+Os dados e o código deste repositório estão sob a licença **MIT** (veja `LICENSE`). Os registros bibliográficos dos `.bib` mantêm os direitos
 dos respectivos editores; os PDFs dos artigos não são redistribuídos.
-
-## Repositórios relacionados
-
-- Código do Luso: https://github.com/MikaelGois/Luso — o acesso está restrito até a conclusão do
-  registro.
