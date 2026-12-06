@@ -1,0 +1,30 @@
+// T6 - dois contadores independentes
+// Nivel padrao: classe, construtor, atributo, metodos e instanciacao.
+classe Contador {
+    inteiro valor;
+
+    construtor(inteiro inicio) {
+        este.valor = inicio;
+    }
+
+    vazio incrementar() {
+        este.valor = este.valor + 1;
+    }
+
+    inteiro obter() {
+        retorne este.valor;
+    }
+}
+
+classe Programa {
+    estatico vazio principal() {
+        Contador c1 = novo Contador(0);
+        c1.incrementar();
+        imprima(c1.obter());
+        c1.incrementar();
+        imprima(c1.obter());
+
+        Contador c2 = novo Contador(10);
+        imprima(c2.obter());
+    }
+}

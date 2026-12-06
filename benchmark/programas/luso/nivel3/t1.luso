@@ -1,0 +1,15 @@
+// T1 - soma, diferenca, produto e resto
+// Nivel padrao: classe e ponto de entrada estatico; operadores so simbolicos.
+classe Programa {
+    estatico vazio principal() {
+        inteiro a = 0;
+        inteiro b = 0;
+        leia(a);
+        leia(b);
+
+        imprima(a + b);
+        imprima(a - b);
+        imprima(a * b);
+        imprima(a % b);
+    }
+}

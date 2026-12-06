@@ -1,0 +1,43 @@
+linguagem,nivel,tarefa,arquivo,tokens,tokens_s1,tokens_s2,tokens_s1s2,linhas,container,entrada,tipos,tipos_variavel,blocos,imports,estruturais,estruturais_s3,sha256,observacao
+C,unico,T1,programas/c/t1.c,74,74,74,74,11,0,1,2,2,1,1,5,5,9f7cd79a9395805431e6b1257db8b46cbb87f21cb29b0511e3837d5e130030ca,
+C,unico,T2,programas/c/t2.c,97,97,97,97,16,0,1,2,4,1,1,5,7,595af307bf7465ed89505ea1130d48853bff24a6af67ecc1bf224d379f4dae88,
+C,unico,T3,programas/c/t3.c,62,62,62,62,10,0,1,2,3,1,1,5,6,c55b946ded7425a48bb329a8c7513410f38df471913dabb1323dbba818c8fa6f,
+C,unico,T4,programas/c/t4.c,143,143,143,143,22,0,1,5,5,1,1,8,8,50011661f358e655c656679fad253b739a517dc8cb5615d3a9e97769ce77d9d0,
+C,unico,T5,programas/c/t5.c,87,87,87,87,16,0,1,6,5,1,1,9,8,8f6bca774e4741f3c13291b599925244b9a366c0ac42be1130ccad0aacfa8803,funcao mdc e tarefa
+C,unico,T6,programas/c/t6.c,143,143,135,135,24,0,1,8,7,1,1,11,10,8c89990a58c08c7f401f252ccb7610a4b45d506f8ba96e6cf813921edf39d2a3,struct e funcoes: emulacao da classe
+Java,unico,T1,programas/java/T1.java,97,97,71,71,12,1,1,4,4,2,1,9,9,9348d2a5ca8e9ce2f373e06270efeceae67b672c16cde14e31fd43ddf9a79468,
+Java,unico,T2,programas/java/T2.java,136,136,106,106,18,1,1,6,6,2,2,12,12,04cae7ff7e0a5eb06bd4dfe06d70a276d7f9233c2ec3ee19eade8d2f71e65e16,Locale e Scanner
+Java,unico,T3,programas/java/T3.java,80,80,68,68,12,1,1,5,5,2,1,10,10,fffc4ec9250381c002fefb96f1ff34c82a14a58a01e02fe2b6c77552e3e368a9,
+Java,unico,T4,programas/java/T4.java,168,168,150,150,23,1,1,8,8,2,1,13,13,818a240c075e4e3bf45df24f04e3364ccdfd0285bd44cd8df57a27d9604ec8de,
+Java,unico,T5,programas/java/T5.java,105,105,91,91,17,1,1,8,7,2,1,13,12,73d167fe9b83d7d9e9b4021449e0f27757776e2bc46156007f9276308d7d1421,funcao mdc e tarefa
+Java,unico,T6,programas/java/T6.java,133,133,103,103,23,1,1,6,5,2,0,10,9,8c48a141c8304179872ccb5d169309046f2b7095791326c09f0dae7be7f6bd2e,classe Contador e tarefa
+Luso,1,T1,programas/luso/nivel1/t1.luso,40,40,40,40,8,0,0,2,2,0,0,2,2,946f6f9938aef601e08ce9fc55d7e94c15d8a64dbf31d83bb98acfac4073b96a,
+Luso,1,T2,programas/luso/nivel1/t2.luso,64,58,64,58,13,0,0,4,4,0,0,4,4,3258383f7f3a343be098c2b905914e2b900375ff3b5a09073d6d2d1324470e35,
+Luso,1,T3,programas/luso/nivel1/t3.luso,27,27,27,27,6,0,0,2,2,0,0,2,2,922bf6c38b651fcde4190ea5b8fe5f80fba7f7397dc24b276f7ea5ac29ec2fd7,
+Luso,2,T1,programas/luso/nivel2/t1.luso,54,54,54,54,10,0,1,2,2,1,0,4,4,1cfee97d9d485c4ab9adb3e2e8ac19a4f2fdf469c3b7b2e83c5677b4b8064336,
+Luso,2,T2,programas/luso/nivel2/t2.luso,84,84,84,84,16,0,1,4,4,1,0,6,6,0f25ef6c3c5eed57fdaf86026d2dd05b278c88c4ea4adf83b3e7064030b88ccc,
+Luso,2,T3,programas/luso/nivel2/t3.luso,42,42,42,42,9,0,1,2,2,1,0,4,4,af5b80c30c086e1046b1ea99b16245fbf5a0ce8874b1dd543ed45da08bf1fb25,
+Luso,2,T4,programas/luso/nivel2/t4.luso,126,126,126,126,22,0,1,5,5,1,0,7,7,a7cd11a0c701ff68f39015717c73fc2c682cb1967e7fe4dffbc8b049b3a68f3a,
+Luso,2,T5,programas/luso/nivel2/t5.luso,73,73,73,73,15,0,1,6,5,1,0,8,7,3b43166beb9a1409475bd5aea6ab357ad3a859a850f266715a74e37cb063eeac,funcao mdc e tarefa; parametros e retorno contam como tipo
+Luso,3,T1,programas/luso/nivel3/t1.luso,59,59,59,59,12,1,1,2,2,2,0,6,6,2b43fcfdd64a6ebb37d4b00e2122024c8397131c7cb9d8c9eaf1a7adc6f7dfbe,
+Luso,3,T2,programas/luso/nivel3/t2.luso,89,89,89,89,18,1,1,4,4,2,0,8,8,42bb23068b8c2454cf24abc31588c3dcf9218bf50fcf630af532fe02a1bb0a20,
+Luso,3,T3,programas/luso/nivel3/t3.luso,47,47,47,47,11,1,1,2,2,2,0,6,6,66b75e801184bb0f12e5b1287260275a50b497de3a27739ac50e5b9b38a5e27c,
+Luso,3,T4,programas/luso/nivel3/t4.luso,131,131,131,131,24,1,1,5,5,2,0,9,9,08dd518e159f22611989b325897dbeab965468bb77df0c4d283ea849eb69f5fc,
+Luso,3,T5,programas/luso/nivel3/t5.luso,79,79,79,79,17,1,1,6,5,2,0,10,9,ba9dca65eed25b4ae1ac5ef1539b0d1b567fa25b282cd681289a35ff7c586303,funcao mdc e tarefa
+Luso,3,T6,programas/luso/nivel3/t6.luso,115,115,97,97,23,1,1,5,4,2,0,9,8,ee38afc7d05894b5ad02bddc7ca07af7a4b33948d0488f4558b4e0f60b4ea94f,classe Contador e tarefa; nao e container
+Portugol,unico,T1,programas/portugol/t1.por,53,53,53,53,13,1,1,1,2,2,0,5,6,cd87f15e5054e5a17f98f8780c250c54f1799abaf04134dc4ca34d4341f01a74,
+Portugol,unico,T2,programas/portugol/t2.por,74,74,74,74,20,1,1,1,4,2,0,5,8,d2e5587e0b0d9c4ce91e76dde7da8c2a6ba83f71069c1d5b07500fa3492e304e,
+Portugol,unico,T3,programas/portugol/t3.por,47,47,47,47,12,1,1,1,3,2,0,5,7,d2bae56251e7de7d8ce74baceeea4f313573021f2ffafac2d8d00714b69da5a0,
+Portugol,unico,T4,programas/portugol/t4.por,121,121,121,121,24,1,1,2,5,2,0,6,9,1612512379625970fd75a754df6efdf3ab1d45bc56424663c919bc2353cba35e,
+Portugol,unico,T5,programas/portugol/t5.por,67,67,67,67,20,1,1,5,5,2,0,9,9,96ce724b89c985066be4430a13216ad96a067fb857b347b32c5f25563c756d97,funcao mdc e tarefa
+Python,unico,T1,programas/python/t1.py,40,40,40,40,6,0,0,0,0,0,0,0,0,6379ac0883b3133fa79711386a00a5313cfae616f5de73a1f36b51b4dd38e15a,
+Python,unico,T2,programas/python/t2.py,59,59,59,59,10,0,0,0,0,0,0,0,0,14a9961ffa4178c0f090e383b9092cbc58cc413cbd51160850182701c0af1d24,
+Python,unico,T3,programas/python/t3.py,32,32,32,32,5,0,0,0,0,0,0,0,0,a3e5ae7a43061d0a701d56f4345b881262d6f819b8929208f6110021c8b44058,
+Python,unico,T4,programas/python/t4.py,92,92,90,90,13,0,0,0,0,0,0,0,0,014f48db1cc99cc132a3fd5d02a1b4a706f23ec05a28b1e4fce7b66662e3ee58,
+Python,unico,T5,programas/python/t5.py,51,51,51,51,9,0,0,0,0,0,0,0,0,061c15bd4123a975f4960ae35e71615576b14ad1ccc44e34d5dc68cecf3be56e,
+Python,unico,T6,programas/python/t6.py,87,87,69,69,14,0,0,0,0,0,0,0,0,d80ee8f17ec509a01c38081af2fbb58dbb27d65bfe5b6c01e7b48979ccdc4df4,classe Contador e tarefa
+VisuAlg,unico,T1,programas/visualg/t1.alg,42,42,42,42,11,1,1,1,2,1,0,4,5,cc38649de824953eca24689742fe45e82b297bbf3c4627fa22cae40e18d66499,
+VisuAlg,unico,T2,programas/visualg/t2.alg,63,63,63,63,18,1,1,1,4,1,0,4,7,8ea604853d181f78c4512f4aecc66fd27e58de49c3656c5760692bbd16481edd,
+VisuAlg,unico,T3,programas/visualg/t3.alg,36,36,36,36,11,1,1,1,3,1,0,4,6,7b8d6b104d692b4e1addd95f7dcdc911a6b5499ef07a7fec281f182ec6ea12aa,
+VisuAlg,unico,T4,programas/visualg/t4.alg,101,101,101,101,22,1,1,2,5,1,0,5,8,4dda45744fde85f8d856ce57a2c012a61c3fe336300784a158eecaf8689c870e,
+VisuAlg,unico,T5,programas/visualg/t5.alg,63,63,63,63,19,1,1,4,5,1,0,7,8,7588fafc01f2043b60f0dfa9cb56911cdcf296f5ff8c082bc389a9b0c4ca23b9,funcao mdc e tarefa

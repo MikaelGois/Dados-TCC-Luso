@@ -1,0 +1,20 @@
+// T2 - media de tres notas, aprovado / recuperacao / reprovado
+// Nivel procedural: condicao entre parenteses, chaves em cada ramo.
+vazio principal() {
+    real n1 = 0;
+    real n2 = 0;
+    real n3 = 0;
+    leia(n1);
+    leia(n2);
+    leia(n3);
+
+    real media = (n1 + n2 + n3) / 3;
+
+    se (media >= 6) {
+        imprima("aprovado");
+    } senao se (media >= 4) {
+        imprima("recuperacao");
+    } senao {
+        imprima("reprovado");
+    }
+}

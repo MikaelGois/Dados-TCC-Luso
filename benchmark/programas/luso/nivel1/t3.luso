@@ -1,0 +1,9 @@
+// T3 - soma de 1 ate n
+// Nivel introdutorio: laco para com limites por extenso, sem parenteses.
+inteiro n = 0
+leia(n)
+
+inteiro soma = 0
+para i de 1 ate n
+    soma = soma + i
+imprima(soma)

@@ -1,0 +1,20 @@
+// T5 - maximo divisor comum por funcao propria
+// Nivel padrao: o metodo estatico faz o papel da funcao do nivel procedural.
+classe Programa {
+    estatico inteiro mdc(inteiro a, inteiro b) {
+        enquanto (b != 0) {
+            inteiro r = a % b;
+            a = b;
+            b = r;
+        }
+        retorne a;
+    }
+
+    estatico vazio principal() {
+        inteiro a = 0;
+        inteiro b = 0;
+        leia(a);
+        leia(b);
+        imprima(mdc(a, b));
+    }
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+benchmark/programas/** text eol=lf
+*.ods binary
+*.png binary

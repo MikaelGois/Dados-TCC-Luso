@@ -1,0 +1,12 @@
+// T3 - soma de 1 ate n
+// Nivel procedural: laco para abreviado, com chaves.
+vazio principal() {
+    inteiro n = 0;
+    leia(n);
+
+    inteiro soma = 0;
+    para (i de 1 ate n) {
+        soma = soma + i;
+    }
+    imprima(soma);
+}

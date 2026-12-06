@@ -1,0 +1,18 @@
+// T5 - maximo divisor comum por funcao propria
+// Nivel procedural: funcao no topo do programa, retorno e laco enquanto.
+inteiro mdc(inteiro a, inteiro b) {
+    enquanto (b != 0) {
+        inteiro r = a % b;
+        a = b;
+        b = r;
+    }
+    retorne a;
+}
+
+vazio principal() {
+    inteiro a = 0;
+    inteiro b = 0;
+    leia(a);
+    leia(b);
+    imprima(mdc(a, b));
+}

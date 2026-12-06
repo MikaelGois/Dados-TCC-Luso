@@ -1,0 +1,28 @@
+// T4 - maior e menor de uma sequencia
+// Nivel padrao: classe e ponto de entrada; lista construida com adiciona.
+classe Programa {
+    estatico vazio principal() {
+        inteiro n = 0;
+        leia(n);
+
+        lista valores = [];
+        para (i de 1 ate n) {
+            inteiro v = 0;
+            leia(v);
+            adiciona(valores, v);
+        }
+
+        inteiro maior = valores[0];
+        inteiro menor = valores[0];
+        para (i de 1 ate tamanho(valores) - 1) {
+            se (valores[i] > maior) {
+                maior = valores[i];
+            }
+            se (valores[i] < menor) {
+                menor = valores[i];
+            }
+        }
+        imprima(maior);
+        imprima(menor);
+    }
+}

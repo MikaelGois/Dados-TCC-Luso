@@ -1,0 +1,11 @@
+// T1 - soma, diferenca, produto e resto
+// Nivel introdutorio: script, sem pontuacao.
+inteiro a = 0
+inteiro b = 0
+leia(a)
+leia(b)
+
+imprima(a + b)
+imprima(a - b)
+imprima(a * b)
+imprima(a % b)
